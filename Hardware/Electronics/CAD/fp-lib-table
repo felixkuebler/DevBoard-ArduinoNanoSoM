@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Connector_PinHeader_2.54mm_Castellated")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/Connector_PinHeader_2.54mm_Castellated.pretty")(options "")(descr ""))
+  (lib (name "Module")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/Module.pretty")(options "")(descr ""))
+)
