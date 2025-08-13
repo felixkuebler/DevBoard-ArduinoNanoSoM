@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Arduino_SoM")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/Arduino_SoM.kicad_sym")(options "")(descr ""))
+)
