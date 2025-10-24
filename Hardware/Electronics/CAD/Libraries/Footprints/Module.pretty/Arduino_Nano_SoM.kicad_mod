@@ -54,6 +54,86 @@
 		)
 	)
 	(attr through_hole)
+	(fp_line
+		(start -3.82 -0.745)
+		(end -3.82 1.255)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c7ff6d69-cf9a-44dc-9e3f-7719f5b17a09")
+	)
+	(fp_line
+		(start -3.82 -0.745)
+		(end -1.82 -0.745)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f8b2aac8-9687-469c-b768-943b143ed067")
+	)
+	(fp_line
+		(start -3.82 17.255)
+		(end -3.82 15.255)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a4e0cc4b-c784-46fb-8920-129c9b5cdc75")
+	)
+	(fp_line
+		(start -3.82 17.255)
+		(end -1.82 17.255)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "69b9baca-aa3f-4ba8-b000-2cc6068b6532")
+	)
+	(fp_line
+		(start 39.38 -0.745)
+		(end 37.38 -0.745)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7925a6c8-640a-43d1-8ec8-3289da8ffe6b")
+	)
+	(fp_line
+		(start 39.38 -0.745)
+		(end 39.38 1.255)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5656d961-89e8-412e-a6c7-6c69c1d7e00b")
+	)
+	(fp_line
+		(start 39.38 17.255)
+		(end 37.38 17.255)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52e51690-44bf-4b8f-8bac-13c6e2f462c2")
+	)
+	(fp_line
+		(start 39.38 17.255)
+		(end 39.38 15.255)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5c79ffa6-ec8b-4f8d-a3e4-8f8df361eecf")
+	)
 	(fp_text user "A6"
 		(at 23.3995 20.889453 90)
 		(unlocked yes)
@@ -779,12 +859,6 @@
 		(roundrect_rratio 0.05)
 		(thermal_bridge_angle 45)
 		(uuid "baeeb4a0-5eb8-4196-97b3-b840a28f64d4")
-	)
-	(group ""
-		(uuid "402a1f22-1aaa-4e51-8d96-638b40fc43e7")
-		(members "41e297c8-054e-434f-abf5-a1cd503a3758" "c3b65140-383b-494e-9286-264dca80e266"
-			"d0b09e50-5b57-43ef-8145-647dbed1e26b"
-		)
 	)
 	(group ""
 		(uuid "41e297c8-054e-434f-abf5-a1cd503a3758")
